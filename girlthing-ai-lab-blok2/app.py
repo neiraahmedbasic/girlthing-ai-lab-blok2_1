@@ -22,14 +22,14 @@ MAX_QUESTION_CHARS = 500   # najduže dozvoljeno pitanje (zaštita od zloupotreb
 MAX_QUESTIONS = 20         # najviše pitanja po razgovoru (kontrola troškova)
 
 # ---------------------------------------------------------------- stranica
-st.set_page_config(page_title="Studentski asistent", page_icon="🎓")
-st.title("🎓 Studentski asistent")
+st.set_page_config(page_title="Asistent za osiguranje", page_icon="🛡️")
+st.title("🛡️ Asistent za osiguranje")
 
 with st.sidebar:
     st.header("O asistentu")
     st.write(
-        "Odgovaram na pitanja o CV-u, razgovoru za posao, GitHub i LinkedIn profilu, "
-        "učenju programiranja, stipendijama i programu GirlTHing AI Lab."
+        "Odgovaram na pitanja o osiguranju, "
+        "osiguranje vozila,objekata..."
     )
     st.caption("Odgovori su samo iz naše baze znanja. Ispod svakog odgovora su izvori.")
     if st.button("🔄 Novi razgovor"):
